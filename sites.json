@@ -1,0 +1,266 @@
+{
+  "categories": [
+    {
+      "id": "ai",
+      "icon": "✦",
+      "name": "AI 工具"
+    },
+    {
+      "id": "video",
+      "icon": "▶",
+      "name": "影视视频"
+    },
+    {
+      "id": "news",
+      "icon": "◉",
+      "name": "新闻资讯"
+    },
+    {
+      "id": "live",
+      "icon": "◉",
+      "name": "直播频道"
+    },
+    {
+      "id": "music",
+      "icon": "♫",
+      "name": "音乐音频"
+    },
+    {
+      "id": "dev",
+      "icon": "⌘",
+      "name": "开发资源"
+    },
+    {
+      "id": "tools",
+      "icon": "◇",
+      "name": "在线工具"
+    },
+    {
+      "id": "cloud",
+      "icon": "☁",
+      "name": "云服务"
+    },
+    {
+      "id": "design",
+      "icon": "✧",
+      "name": "设计灵感"
+    },
+    {
+      "id": "life",
+      "icon": "⌂",
+      "name": "生活购物"
+    }
+  ],
+  "sites": [
+    {
+      "id": "chatgpt",
+      "cat": "ai",
+      "name": "ChatGPT",
+      "url": "https://chatgpt.com/",
+      "desc": "AI 对话与创作"
+    },
+    {
+      "id": "claude",
+      "cat": "ai",
+      "name": "Claude",
+      "url": "https://claude.ai/",
+      "desc": "智能写作与分析"
+    },
+    {
+      "id": "gemini",
+      "cat": "ai",
+      "name": "Google Gemini",
+      "url": "https://gemini.google.com/",
+      "desc": "Google AI 助手"
+    },
+    {
+      "id": "deepseek",
+      "cat": "ai",
+      "name": "DeepSeek",
+      "url": "https://chat.deepseek.com/",
+      "desc": "深度思考与问答"
+    },
+    {
+      "id": "perplexity",
+      "cat": "ai",
+      "name": "Perplexity",
+      "url": "https://www.perplexity.ai/",
+      "desc": "AI 搜索引擎"
+    },
+    {
+      "id": "bilibili",
+      "cat": "video",
+      "name": "哔哩哔哩",
+      "url": "https://www.bilibili.com/",
+      "desc": "视频与弹幕社区"
+    },
+    {
+      "id": "youtube",
+      "cat": "video",
+      "name": "YouTube",
+      "url": "https://www.youtube.com/",
+      "desc": "全球视频平台"
+    },
+    {
+      "id": "netflix",
+      "cat": "video",
+      "name": "Netflix",
+      "url": "https://www.netflix.com/",
+      "desc": "影视流媒体"
+    },
+    {
+      "id": "douyin",
+      "cat": "video",
+      "name": "抖音",
+      "url": "https://www.douyin.com/",
+      "desc": "短视频平台"
+    },
+    {
+      "id": "zhihu",
+      "cat": "news",
+      "name": "知乎",
+      "url": "https://www.zhihu.com/",
+      "desc": "知识与观点分享"
+    },
+    {
+      "id": "thepaper",
+      "cat": "news",
+      "name": "澎湃新闻",
+      "url": "https://www.thepaper.cn/",
+      "desc": "时事新闻"
+    },
+    {
+      "id": "weibo",
+      "cat": "news",
+      "name": "微博",
+      "url": "https://weibo.com/",
+      "desc": "热点与社交"
+    },
+    {
+      "id": "cctv",
+      "cat": "live",
+      "name": "央视网",
+      "url": "https://www.cctv.com/",
+      "desc": "中央广播电视总台"
+    },
+    {
+      "id": "music163",
+      "cat": "music",
+      "name": "网易云音乐",
+      "url": "https://music.163.com/",
+      "desc": "音乐与歌单"
+    },
+    {
+      "id": "qqmusic",
+      "cat": "music",
+      "name": "QQ音乐",
+      "url": "https://y.qq.com/",
+      "desc": "在线音乐"
+    },
+    {
+      "id": "github",
+      "cat": "dev",
+      "name": "GitHub",
+      "url": "https://github.com/",
+      "desc": "代码托管与开源"
+    },
+    {
+      "id": "stackoverflow",
+      "cat": "dev",
+      "name": "Stack Overflow",
+      "url": "https://stackoverflow.com/",
+      "desc": "开发者问答"
+    },
+    {
+      "id": "juejin",
+      "cat": "dev",
+      "name": "稀土掘金",
+      "url": "https://juejin.cn/",
+      "desc": "技术社区"
+    },
+    {
+      "id": "codepen",
+      "cat": "dev",
+      "name": "CodePen",
+      "url": "https://codepen.io/",
+      "desc": "在线代码实验室"
+    },
+    {
+      "id": "google",
+      "cat": "tools",
+      "name": "Google",
+      "url": "https://www.google.com/",
+      "desc": "全球搜索"
+    },
+    {
+      "id": "translate",
+      "cat": "tools",
+      "name": "DeepL 翻译",
+      "url": "https://www.deepl.com/translator",
+      "desc": "精准翻译"
+    },
+    {
+      "id": "wikipedia",
+      "cat": "tools",
+      "name": "维基百科",
+      "url": "https://www.wikipedia.org/",
+      "desc": "自由百科全书"
+    },
+    {
+      "id": "cloudflare",
+      "cat": "cloud",
+      "name": "Cloudflare",
+      "url": "https://dash.cloudflare.com/",
+      "desc": "边缘云与网络服务"
+    },
+    {
+      "id": "vercel",
+      "cat": "cloud",
+      "name": "Vercel",
+      "url": "https://vercel.com/",
+      "desc": "前端部署平台"
+    },
+    {
+      "id": "aliyun",
+      "cat": "cloud",
+      "name": "阿里云",
+      "url": "https://www.aliyun.com/",
+      "desc": "云计算服务"
+    },
+    {
+      "id": "dribbble",
+      "cat": "design",
+      "name": "Dribbble",
+      "url": "https://dribbble.com/",
+      "desc": "设计作品灵感"
+    },
+    {
+      "id": "behance",
+      "cat": "design",
+      "name": "Behance",
+      "url": "https://www.behance.net/",
+      "desc": "创意作品集"
+    },
+    {
+      "id": "figma",
+      "cat": "design",
+      "name": "Figma",
+      "url": "https://www.figma.com/",
+      "desc": "在线界面设计"
+    },
+    {
+      "id": "taobao",
+      "cat": "life",
+      "name": "淘宝",
+      "url": "https://www.taobao.com/",
+      "desc": "综合购物"
+    },
+    {
+      "id": "jd",
+      "cat": "life",
+      "name": "京东",
+      "url": "https://www.jd.com/",
+      "desc": "品质购物"
+    }
+  ]
+}
